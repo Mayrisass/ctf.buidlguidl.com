@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@ponder/core": "^0.6.25",
-    "hono": "^4.5.11",
+    "hono": "^4.13.26",
     "viem": "^2.17.4"
   },
   "devDependencies": {
